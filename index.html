@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para ti mi vida</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      color: #fff;
+      background: linear-gradient(rgba(0,0,0,0.28), rgba(0,0,0,0.28)),
+                  url("images/Atardecer.jpg") no-repeat center center fixed;
+      background-size: cover;
+      padding: 30px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Encabezado */
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .hero-photo {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+      display: inline-block;
+      border: 3px solid rgba(255,255,255,0.06);
+    }
+    h1#page-title {
+      margin: 14px 0 0 0;
+      font-size: 2rem;
+      color: #ffe9c2;
+    }
+
+    /* Galería + texto: 3 columnas (izq - texto - der) */
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .column {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .column img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+      border: 2px solid rgba(255,255,255,0.04);
+    }
+
+    /* Bloque central de texto */
+    .text {
+      background: rgba(0,0,0,0.45);
+      padding: 26px;
+      border-radius: 14px;
+      font-size: 1.12rem;
+      line-height: 1.7;
+      text-align: center;
+      min-height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Video centrado */
+    .video {
+      margin-top: 30px;
+      text-align: center;
+    }
+    .video video {
+      width: 80%;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+      background: #000;
+    }
+
+    /* Botón de música */
+    .music-btn {
+      text-align: center; /* Centra el botón en la página */
+      margin: 20px 0;
+    }
+
+    .music-btn button {
+      padding: 12px 24px;
+      font-size: 16px;
+      font-family: Georgia, serif;
+      border: none;
+      border-radius: 8px;
+      background: black; /* Fondo negro */
+      color: white;      /* Texto blanco */
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .music-btn button:hover {
+      background: #333; /* Gris oscuro al pasar el mouse */
+    }
+
+    @media (max-width: 900px) {
+      .gallery { grid-template-columns: 1fr; }
+      .column { flex-direction: row; gap: 10px; overflow-x: auto; }
+      .column img { height: 120px; min-width: 180px; }
+      .text { margin: 16px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Encabezado: foto de ambos + título -->
+    <header class="header">
+      <img class="hero-photo" src="images/33.jpg" alt="Nosotros juntos">
+      <h1 id="page-title">Feliz cumpleaños Amor de mi Eternidad</h1>
+    </header>
+
+      <div class="music-btn">
+    <button onclick="document.getElementById('spotify-player').style.display='block'">
+      🎶 Escúchame
+    </button>
+  </div>
+
+  <!-- Reproductor de Spotify (oculto al inicio) -->
+  <div id="spotify-player" style="display:none; margin-top:20px; text-align:center;">
+    <iframe style="border-radius:12px" 
+            src="https://open.spotify.com/intl-es/track/0lacKf3kZXbQ1F17QvurMs?si=0d1e63a127cb4da0" 
+            width="300" height="80" frameBorder="0" 
+            allowfullscreen="" 
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+            loading="lazy">
+    </iframe>
+  </div>
+
+    <!-- Galería de 3 columnas: 5 fotos a la izquierda, texto en el centro, 5 fotos a la derecha -->
+    <main class="gallery">
+      <!-- Columna izq -->
+      <div class="column">
+        <img src="images/50.jpg" alt="Recuerdo 1" loading="lazy">
+        <img src="images/12.jpg" alt="Recuerdo 2" loading="lazy">
+        <img src="images/3.jpg" alt="Recuerdo 3" loading="lazy">
+        <img src="images/9.jpg" alt="Recuerdo 4" loading="lazy">
+        <img src="images/51.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/Jp parapente.JPG" alt="Recuerdo 5" loading="lazy">
+        <img src="images/34.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/36.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/37.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/39.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/42.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/5.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/54.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/58.JPG" alt="Recuerdo 5" loading="lazy">
+        <img src="images/59.JPG" alt="Recuerdo 5" loading="lazy">
+        <img src="images/6.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/7.jpg" alt="Recuerdo 5" loading="lazy">
+        <img src="images/8.jpg" alt="Recuerdo 5" loading="lazy">
+      </div>
+
+      <!-- Texto central (pega aquí tu mensaje) -->
+      <div class="text">
+        <div>
+          <p>
+            Siéndote sincero no iba a hacer esto, no porque no quiera, sino porque pienso muchas veces que no quieres 
+            volver a saber nada de mí nunca más. La realidad es que entre más se acerca esta fecha, tu fecha, dentro 
+            de mí se cruzan cientos de emociones. Son unos días e incluso semanas en las cuales la nostalgia me invade 
+            haciéndome recordar absolutamente cada momento vivido a tu lado y lo especial que fuiste para mi desde el 
+            día 1, sigues siendo y siempre serás. Precisamente por eso y porque hace dos años en tu primer cumpleaños 
+            que compartimos juntos, cuando me dijiste que por primera vez volvías a sentir ese día especial después de 
+            tantos años, quiero tener este detalle contigo. Quizá no es mucho, pero sabes el esfuerzo que implica 
+            conseguir este tipo de flores, las cuales siempre recordaré como tus favoritas, en esta ciudad y espero que 
+            no las veas solamente como un detalle, sino como una muestra del amor que siento y sentiré toda la vida por 
+            ti.
+            Las flores rojas en general simbolizan amor y pasión, por otro lado, las blancas, en general simbolizan pureza 
+            y calma. Pero cuando puntualmente hablamos de los tulipanes y retomamos su historia millones de años atrás 
+            desde las civilizaciones persa y otomana, el significado de regalar este tipo de flores es mucho más profundo. 
+            Los rojos, más allá de un amor apasionado y del deseo físico, simbolizan un amor sincero, estable, sereno, 
+            auténtico y duradero, asociado a una declaración clara: “Te amo de verdad, no tengo dudas”. Son una confesión 
+            de amor profundo y genuino, con intenciones serias y estables; una promesa de un sentimiento que no es pasajero, 
+            sino que busca permanencia; y un equilibrio entre la intensidad de la pasión y la pureza de un amor honesto. 
+            Los blancos, más allá de la pureza y la calma, simbolizan un amor inocente, próspero, pacífico, respetuoso y 
+            noble, asociados a la humildad. Son una confesión de un amor puro y desinteresado, libre de engaños e intenciones 
+            ocultas; simbolizan respeto profundo y admiración hacia la persona que los recibe; nuevos comienzos y reconciliación, 
+            ya que se interpretan como una forma elegante de pedir perdón; y en contextos solemnes, transmiten consuelo, 
+            esperanza y espiritualidad.
+            Todo lo anterior es lo que pretendo transmitirte con el fin de que te sientas especial, aunque sé que probablemente 
+            este año todo sea diferente, ya que después de muchos años podrás compartir nuevamente un cumpleaños con tu papá y 
+            no habrá nadie ni nada más que te haga sentir más especial que su presencia. Solo quiero que sepas que siempre te 
+            llevo en mi corazón, mi mente y mi existencia; que siempre recordaré las cosas que amas y te hacen sentir especial 
+            y amada; y que, desde lejitos siempre celebraré tus logros, triunfos y tu vida. Mereces todo lo bueno de esta vida.
+            Feliz cumpleaños amor de mi eternidad. Te amo hasta el infinito y más allá, ida y vuelta en pasitos de tortuga.
+            Con amor, Juan
+          </p>
+        </div>
+      </div>
+
+      <!-- Columna der -->
+      <div class="column">
+        <img src="images/13.jpg" alt="Recuerdo 6" loading="lazy">
+        <img src="images/30.jpg" alt="Recuerdo 7" loading="lazy">
+        <img src="images/51.jpg" alt="Recuerdo 8" loading="lazy">
+        <img src="images/55.jpg" alt="Recuerdo 9" loading="lazy">
+        <img src="images/41.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/Salo parapente.JPG" alt="Recuerdo 10" loading="lazy">
+        <img src="images/10.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/15.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/16.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/17.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/19.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/21.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/22.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/25.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/27.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/28.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/29.jpg" alt="Recuerdo 10" loading="lazy">
+        <img src="images/32.jpg" alt="Recuerdo 10" loading="lazy">
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>
